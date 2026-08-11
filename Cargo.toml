@@ -1,0 +1,65 @@
+[package]
+name = "privacyguard"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+description = "Local-first Windows clipboard privacy sanitizer"
+license = "MIT"
+publish = false
+default-run = "privacyguard"
+
+[lib]
+name = "privacy_guard"
+path = "src/lib.rs"
+
+[[bin]]
+name = "privacyguard"
+path = "src/main.rs"
+
+[[bin]]
+name = "privacyguard-agent"
+path = "src/bin/privacyguard-agent.rs"
+
+[dependencies]
+clap = { version = "4.6.6", features = ["derive"] }
+regex = "1.13.1"
+serde = { version = "1.0.229", features = ["derive"] }
+serde-saphyr = "1.0.1"
+sha2 = "0.11.0"
+thiserror = "2.0.20"
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.23", features = ["env-filter", "fmt"] }
+unicode-normalization = "0.1.25"
+url = "2.5.8"
+zeroize = { version = "1.9.0", features = ["derive"] }
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.62.2", features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Gdi",
+    "Win32_Security",
+    "Win32_System_DataExchange",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Memory",
+    "Win32_System_Registry",
+    "Win32_System_Threading",
+    "Win32_UI_Shell",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+unused_lifetimes = "deny"
+unused_qualifications = "warn"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+module_name_repetitions = "allow"
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"
+
+[profile.release]
+codegen-units = 1
+lto = "thin"
+strip = "symbols"

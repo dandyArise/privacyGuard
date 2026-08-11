@@ -1,0 +1,8 @@
+mode: standard
+invisible_characters: remove
+normalize_unicode: true
+clean_tracking_urls: true
+tracking_parameters: [utm_source, fbclid, gclid]
+ignored_apps: []
+max_clipboard_bytes: 1048576
+start_with_windows: false

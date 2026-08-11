@@ -1,0 +1,7 @@
+/target/
+/.repolens/
+/.tools/
+/.idea/
+/.vscode/
+*.log
+privacyguard.yaml

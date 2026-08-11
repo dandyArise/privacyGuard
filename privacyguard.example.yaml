@@ -1,0 +1,23 @@
+mode: standard
+invisible_characters: audit
+normalize_unicode: true
+clean_tracking_urls: true
+tracking_parameters:
+  - utm_source
+  - utm_medium
+  - utm_campaign
+  - utm_term
+  - utm_content
+  - fbclid
+  - gclid
+  - msclkid
+ignored_apps:
+  - KeePass.exe
+  - KeePassXC.exe
+  - Bitwarden.exe
+  - 1Password.exe
+max_clipboard_bytes: 8388608
+start_with_windows: false
+
+# ignored_apps identifies desktop processes only. Browser extensions appear as
+# chrome.exe, msedge.exe or firefox.exe and cannot be distinguished reliably.
