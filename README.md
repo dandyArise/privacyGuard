@@ -1,5 +1,18 @@
 # PrivacyGuard
 
+<p align="center">
+  <a href="https://github.com/dandyArise/privacyGuard/stargazers"><img src="https://img.shields.io/github/stars/dandyArise/privacyGuard?style=flat-square" alt="GitHub stars"></a>
+  <img src="https://img.shields.io/github/languages/top/dandyArise/privacyGuard?style=flat-square" alt="Primary language">
+  <img src="https://img.shields.io/github/last-commit/dandyArise/privacyGuard?style=flat-square" alt="Last commit">
+  <a href="https://github.com/dandyArise/privacyGuard/blob/main/LICENSE"><img src="https://img.shields.io/github/license/dandyArise/privacyGuard?style=flat-square" alt="License"></a>
+</p>
+
+<p align="center">
+  <a href="#main-capabilities">Main capabilities</a> ·
+  <a href="#installation">Installation</a> ·
+  <a href="#troubleshooting">Troubleshooting</a>
+</p>
+
 ## Purpose
 
 PrivacyGuard is a local Windows clipboard watcher written in Rust. It detects sensitive
